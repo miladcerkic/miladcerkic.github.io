@@ -17,12 +17,11 @@
 
     <!-- Custom CSS -->
     <link href="css/uspit.css" rel="stylesheet">
-    <link href="css/activmap.css" rel="stylesheet" >
 
     <!-- Custom Fonts -->
     <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -100,32 +99,7 @@
             <div class="row">
                 <div class="col-lg-12 text-center">
                     <h2>Aktivnosti Udruženja</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                     <hr class="star-primary">
-                   <h3>Ponuda iz oblasti mentalnog zdravlja za kompanije</h3>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12"><!-- col-lg-offset-2-->
-                    <p>Kada je u pitanju profesionalni nivo, izazovi iz oblasti mentalnog zdravlja su jedni od vodećih izvora invaliditeta kod uposlenika širom svijeta. Jednako su zastupljeni u nerazvijenim i razvijenim zemljama, neovisno od dobi, spolu ili socijalnom statusu. Generalni trendovi u svijetu pokazuju da ćemo se u budućnosti sresti sa uvećanim brojem mentalnih izazova zaposlenika. Svjetska zdravstvena organizacija (WHO) predviđa da će do 2020. godine depresija postati drugo oboljenje po učestalosti koje izaziva onesposobljenost za rad (odmah iza kardiovaskularnih bolesti), a do 2030. godine očekuje se da će preuzeti i prvo mesto. Karakteristično za sve mentalne izazove 21. stoljeća jeste što se u jednom trenutku isprepletu, i lični i profesionalni, i teško, pa čak i nemoguće ih je razdvojiti.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 text-center">
-                    <a href="/pdf/USPIT-prijedlog-za-saradnju-kompanije.pdf" target="_blank" class="btn btn-primary btn-lg">
-                        <i class="fa fa-download"></i> Preuzmi Ponudu
-                    </a>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <p>&nbsp;</p>
-                    <p>&nbsp;</p>
-                    <h3>Ostale Aktivnosti</h3>
-                    <p>&nbsp;</p>
+                    <hr class="star-primary">
                 </div>
             </div>
             <div class="row">
@@ -246,9 +220,11 @@
             </div>
             <div class="row">
                 <div class="col-lg-12">
-                    <h3>Predsjednica Udruženja</h3>
-                    <p>Armina Čerkić <br /><a href="mailto:armina@uspit.ba">armina@uspit.ba</a></p>
+                    <!--<h3>Predsjednica Udruženja</h3>
+                    <p>Armina Čerkić <br /><a href="mailto:armina@uspit.ba">armina@uspit.ba</a></p>-->
+                    <p>U stanju mirovanja od 2020. god. Struktura se  
                 </div>
+                <!--
                 <div class="col-lg-12">
                     <h3>Upravni odbor</h3>
                 </div>
@@ -258,12 +234,12 @@
                 <div class="col-lg-8">
                     <p>Đema Voloder – Nadarević<br /><a href="mailto:djema@uspit.ba">djema@uspit.ba</a></p>
                 </div>
-                <div class="col-lg-12"><!-- col-lg-offset-2-->
+                <div class="col-lg-12"><
                     <p>&nbsp;</p>
                     <h4>Blagajnica</h4>
                     <p>Alisa Ćatić<br /><a href="mailto:alisac@uspit.ba">alisa@uspit.ba</a></p>
                 </div>
-                <div class="col-lg-12"><!-- col-lg-offset-2-->
+                <div class="col-lg-12">
                     <h4>Etički odbor</h4>
                 </div>
                 <div class="col-lg-4">
@@ -275,6 +251,7 @@
                 <div class="col-lg-4">
                     <p>Morgijana Karić Nezirović<br /><a href="mailto:morgijana@uspit.ba">morgijana@uspit.ba</a></p>
                 </div>
+                -->
             </div>
         </div>
     </section>
@@ -303,9 +280,6 @@
                     <a href="/pdf/pristupnica-uspit.pdf" target="_blank" class="btn btn-lg btn-outline">
                         <i class="fa fa-download"></i> Preuzmi Pristupnicu
                     </a>
-                    <a href="/pdf/eticki_kodeks_uspit.pdf" target="_blank" class="btn btn-lg btn-outline" style="margin-left:20px;">
-                        <i class="fa fa-download"></i> Preuzmi Etički kodeks
-                    </a>
                 </div>
             </div>
         </div>
@@ -322,73 +296,47 @@
                 </div>
             </div>
             <div class="row">
-            <div id="activmap-wrapper">
-                <div id="activmap-places" class="hidden-xs"></div>
-                <div id="activmap-container">
-                        <div id="activmap-canvas"></div>
+                <div class="col-lg-8 col-lg-offset-2">
+                    <!-- To configure the contact form email address, go to mail/contact_me.php and update the email address in the PHP file on line 19. -->
+                    <!-- The form should work on most web servers, but if the form is not working you may need to configure your web server differently. -->
+                    <form name="sentMessage" id="contactForm" novalidate>
+                        <div class="row control-group">
+                            <div class="form-group col-xs-12 floating-label-form-group controls">
+                                <label>Ime</label>
+                                <input type="text" class="form-control" placeholder="Ime" id="name" required data-validation-required-message="Molimo vas unesite ime i prezime.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <div class="row control-group">
+                            <div class="form-group col-xs-12 floating-label-form-group controls">
+                                <label>E-mail Adresa</label>
+                                <input type="email" class="form-control" placeholder="E-mail Adresa" id="email" required data-validation-required-message="Molimo vas unesite e-mail adresu.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <div class="row control-group">
+                            <div class="form-group col-xs-12 floating-label-form-group controls">
+                                <label>Broj Telefona</label>
+                                <input type="tel" class="form-control" placeholder="Broj Telefona" id="phone" required data-validation-required-message="Molimo vas unesite broj telefona.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <div class="row control-group">
+                            <div class="form-group col-xs-12 floating-label-form-group controls">
+                                <label>Tekst Poruke</label>
+                                <textarea rows="5" class="form-control" placeholder="Tekst Poruke" id="message" required data-validation-required-message="Molimo vas unesite poruku."></textarea>
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <br>
+                        <div id="success"></div>
+                        <div class="row">
+                            <div class="form-group col-xs-12">
+                                <button type="submit" class="btn btn-success btn-lg">Pošalji</button>
+                            </div>
+                        </div>
+                    </form>
                 </div>
-                <select name="marker_type[]" id="city" class="form-control">
-                        <option value="all">Svi gradovi</option>
-                        <option value="banja-luka">Banja Luka</option>
-                        <option value="banovici">Banovići</option>
-                        <option value="bihac">Bihać</option>
-                        <option value="bijeljina">Bijeljina</option>
-                        <option value="bosanska-krupa">Bosanska Krupa</option>
-                        <option value="bosanski-brod">Bosanski Brod</option>
-                        <option value="bratunac">Bratunac</option>
-                        <option value="brcko">Brčko</option>
-                        <option value="bugojno">Bugojno</option>
-                        <option value="busovaca">Busovača</option>
-                        <option value="buzim">Bužim</option>
-                        <option value="capljina">Čapljina</option>
-                        <option value="cazin">Cazin</option>
-                        <option value="celic">Čelić</option>
-                        <option value="citluk">Čitluk</option>
-                        <option value="derventa">Derventa</option>
-                        <option value="doboj">Doboj</option>
-                        <option value="doboj-jug">Doboj Jug</option>
-                        <option value="domaljevac">Domaljevac</option>
-                        <option value="gorazde">Goražde</option>
-                        <option value="gracanica">Gračanica</option>
-                        <option value="gradacac">Gradačac</option>
-                        <option value="ilijas">Ilijaš</option>
-                        <option value="kakanj">Kakanj</option>
-                        <option value="kalesija">Kalesija</option>
-                        <option value="kiseljak">Kiseljak</option>
-                        <option value="kljuc">Ključ</option>
-                        <option value="konjic">Konjic</option>
-                        <option value="livno">Livno</option>
-                        <option value="ljubuski">Ljubuški</option>
-                        <option value="loncari">Lončari</option>
-                        <option value="maglaj">Maglaj</option>
-                        <option value="modrica">Modriča</option>
-                        <option value="mostar">Mostar</option>
-                        <option value="nemila">Nemila</option>
-                        <option value="neum">Neum</option>
-                        <option value="novi-grad">Novi Grad</option>
-                        <option value="orasje">Orašje</option>
-                        <option value="posusje">Posušje</option>
-                        <option value="prijedor">Prijedor</option>
-                        <option value="prnjavor">Prnjavor</option>
-                        <option value="sanski-most">Sanski Most</option>
-                        <option value="sarajevo">Sarajevo</option>
-                        <option value="siroki-brijeg">Široki Brijeg</option>
-                        <option value="srebrenik">Srebrenik</option>
-                        <option value="stolac">Stolac</option>
-                        <option value="tesanj">Tešanj</option>
-                        <option value="teslic">Teslić</option>
-                        <option value="tomislavgrad">Tomislavgrad</option>
-                        <option value="travnik">Travnik</option>
-                        <option value="trebinje">Trebinje</option>
-                        <option value="tuzla">Tuzla</option>
-                        <option value="velika-kladusa">Velika Kladuša</option>
-                        <option value="visoko">Visoko</option>
-                        <option value="vitez">Vitez</option>
-                        <option value="zavidovici">Zavidovići</option>
-                        <option value="zenica">Zenica</option>
-                        <option value="zepce">Žepče</option>
-                        <option value="zivinice">Živinice</option>
-                </select>
             </div>
         </div>
     </section>
@@ -629,17 +577,6 @@
 
     <!-- Custom Theme JavaScript -->
     <script src="js/freelancer.js"></script>
-
-
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA5S7V3coQ7xIZCKgXWNjo2u8neBGj7r4E&v=3.exp&region=BA&libraries=places"></script>
-    <script src="js/jquery-activmap.js"></script>
-    <script>
-        $(document).ready(function(){
-            $('#activmap-wrapper').activmap({
-                places: 'data/map.json'
-            });
-        });
-    </script>
 
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
